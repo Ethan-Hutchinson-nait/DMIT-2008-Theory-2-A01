@@ -1,95 +1,81 @@
 {
   "site": {
-    "title": "Gianmarco Cavallo - Freelance front-end Developer",
-    "description": "I'm a developer based in Italy, passionate about user experience and specializing in engaging animations and micro-interactions. My primary tools of choice include: JavaScript, React, Solid.js, Astro, Svelte, and Node.js.",
+    "title": "Ethan Hutchinson | Web Designer and Developer",
+    "description": "Portfolio of Ethan Hutchinson, a web design and development student based in Edmonton, Alberta.",
     "footer": {
       "year": "2026",
       "prefix": "Built on",
       "frameworkName": "React",
       "frameworkUrl": "https://react.dev/",
-      "author": "AI under the guidance of DanG-IT Professional"
+      "author": "Ethan Hutchinson"
     }
   },
   "seo": {
-    "personName": "Gianmarco",
-    "jobTitle": "Freelance Frontend Developer",
-    "worksFor": "Self-Employed",
-    "location": "Italy",
-    "countryCode": "IT",
-    "nationality": "Italy",
-    "publisherName": "Gianmarco",
+    "personName": "Ethan Hutchinson",
+    "jobTitle": "Web Design and Development Student",
+    "worksFor": "Nait",
+    "location": "Edmonton, Alberta",
+    "countryCode": "CA",
+    "nationality": "Canadian",
+    "publisherName": "Ethan Hutchinson",
     "sameAs": [
-      "https://www.linkedin.com/in/gianmarco-cavallo/",
-      "https://github.com/Ladvace"
+      "https://github.com/ethan-hutchinson-nait"
     ]
   },
   "intro": {
     "welcomeLabel": "welcome",
-    "name": "Gianmarco Cavallo",
-    "summary": "a software developer with strong focus on the user experience, animations and micro interactions",
+    "name": "Ethan Hutchinson",
+    "summary": "a web design and development student based in Edmonton, focused on creating responsive, accessible, and easy-to-use websites",
     "socialButtons": [
       {
         "ariaLabel": "github profile",
         "screenReaderLabel": "GitHub Profile",
         "icon": "ri:github-fill",
-        "url": "https://github.com/Ladvace"
+        "url": "https://github.com/ethan-hutchinson-nait"
       },
       {
         "ariaLabel": "linkedin profile",
         "screenReaderLabel": "Linkedin Profile",
         "icon": "ri:linkedin-box-fill",
-        "url": "https://www.linkedin.com/in/gianmarco-cavallo/"
-      },
-      {
-        "ariaLabel": "dribble profile",
-        "screenReaderLabel": "Dribble Profile",
-        "icon": "ri:dribbble-fill",
-        "url": "https://dribbble.com/Ladvace_Jace"
+        "url": "https://www.linkedin.com/in/ethan-hutchinson-1aa50244b/"
       }
     ],
-    "supportLink": {
-      "url": "https://ko-fi.com/M4M71O34X",
-      "imageSrc": "https://storage.ko-fi.com/cdn/kofi6.png?v=6",
-      "imageAlt": "Buy Me a Coffee at ko-fi.com"
-    },
+    "supportLink": null,
     "image": {
-      "src": "/me.webp",
-      "alt": "memoji of gianmarco"
+      "src": "/pixel-me.png",
+      "alt": "Portrait of Ethan Hutchinson"
     }
   },
   "about": {
     "title": "About me",
-    "intro": "Hi, I'm Gianmarco, a front-end software developer from Italy.",
-    "toolsIntro": "My primary tools of choice includes:",
+    "intro": "Hi, I'm Ethan, a web design and development student at NAIT in Edmonton, Alberta.",
+    "toolsIntro": "Some of the tools and technologies I work with include:",
     "tools": [
+      "HTML", 
+      "CSS",
       "JavaScript",
+      "WordPress",
       "React",
-      "Solidjs",
-      "Astro",
-      "Svelte",
-      "Nodejs"
+      "Figma",
+      "PHP"
     ],
-    "passion": "Beyond coding, I'm passionate about design, illustration, animation and 3D modelling and traveling. An unusual hobby of mine is collecting vintage passports, they're interesting pieces of history to me.",
-    "approach": "While I have some preferred tools, I always choose the best one for the job, even if it's not on my usual list. My goal is to find the right solution for each project."
+    "passion": "Outside of web design, I train Muay Thai and enjoy exploring technology and building personal projects either with code or physical computer hardware.",
+    "approach": "I focus on clear layouts, responsive design, and practical solutions that make websites straightforward to use."
   },
   "contacts": {
-    "title": "Let's start working together!",
+    "title": "Let's work together!",
     "contactDetailsTitle": "Contact Details",
-    "email": "contact@gianmarcocavallo.com",
-    "location": "Italy",
-    "socialsTitle": "Socials",
+    "email": "hutche10@gmail.com",
+    "location": "Edmonton, Alberta, Canada",
+    "socialsTitle": "Find me online",
     "socialLinks": [
       {
         "label": "Linkedin",
-        "url": "https://www.linkedin.com/in/gianmarco-cavallo/"
+        "url": "https://www.linkedin.com/in/ethan-hutchinson-1aa50244b/"
       },
       {
         "label": "Github",
-        "url": "https://github.com/Ladvace"
-      },
-      {
-        "label": "Discord",
-        "url": "https://discordapp.com/users/163300027618295808"
+        "url": "https://github.com/ethan-hutchinson-nait"
       }
     ]
   },
@@ -99,21 +85,21 @@
   },
   "now": {
     "title": "Now",
-    "helpLabel": "what's that ?",
+    "helpLabel": "what's a now page?",
     "helpUrl": "https://sive.rs/nowff",
-    "status": "Currently working fulltime"
+    "status": "Studying web design and development at NAIT and working on my portfolio."
   },
   "sections": {
     "schoolAssignment": {
       "title": "DMIT-2008 Theory 2",
       "href": "https://www.nait.ca/nait/marketing/new-media-and-it-programs",
       "target": "_blank",
-      "placeholder": "Final Graduating Class"
+      "placeholder": "Portfolio, API integration, testing, and deployment."
     },
     "comingSoon": {
       "title": "Coming Soon",
       "message": "This area is reserved for a new component that is currently being designed.",
-      "cta": "Design in progress"
+      "cta": "Design & Development in progress"
     }
   }
 }
