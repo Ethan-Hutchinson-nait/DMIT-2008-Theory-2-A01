@@ -22,14 +22,21 @@
     "react-icons": "5.7.0"
   },
   "devDependencies": {
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.3",
     "@unocss/cli": "^66.13.1",
     "@unocss/postcss": "^66.13.1",
     "@unocss/preset-uno": "^66.13.1",
     "@unocss/reset": "^66.13.1",
     "@unocss/webpack": "^66.13.1",
+    "@vitejs/plugin-react": "^5.2.0",
     "concurrently": "^9.2.5",
     "eslint": "^9",
     "eslint-config-next": "16.5.0",
-    "unocss": "^66.13.1"
+    "jsdom": "^26.1.0",
+    "msw": "^2.15.0",
+    "unocss": "^66.13.1",
+    "vite": "^7.3.8",
+    "vitest": "^4.1.12"
   }
 }
