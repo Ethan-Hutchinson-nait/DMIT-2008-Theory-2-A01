@@ -1,8 +1,10 @@
 # Theory 2
 
-> Student Name: **YOUR_NAME**
+> Student Name: **Ethan Hutchinson**
+>
+> GitHub Username: **Ethan-Hutchinson-nait**
 
-![Website Screenshot](./docs/images/screenshot.png)
+![Deployed website screenshot](./docs/images/screenshot.png)
 
 In this assignment, you will demonstrate your ability to
 
